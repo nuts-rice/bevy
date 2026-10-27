@@ -51,8 +51,8 @@ mod stats;
 mod status;
 mod video;
 
-pub const WIDTH: u32 = 900;
-pub const HEIGHT: u32 = 900;
+pub const WIDTH: u32 = 896;
+pub const HEIGHT: u32 = 896;
 
 #[derive(FromArgs, Resource, Clone)]
 /// Config
