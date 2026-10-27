@@ -184,8 +184,8 @@ fn encoder_thread(
             Err(e) => tracing::error!(error = %e, "H.264 encode error"),
         }
         encode_duration.store(start.elapsed().as_micros() as u64, Ordering::Relaxed);
-        if let Err(e) = producer.finish() {
-            tracing::error!(error = %e, "error while finishing video track");
-        }
+    }
+    if let Err(e) = producer.finish() {
+        tracing::error!(error = %e, "error while finishing video track");
     }
 }
