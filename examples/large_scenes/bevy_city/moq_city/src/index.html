@@ -9,7 +9,7 @@
 			body {
 				font-family: system-ui, sans-serif;
 				color-scheme: dark;
-				background: #0a0a0a;
+				background: #004f;
 				color: #e0e0e0;
 				min-height: 100vh;
 				display: flex;
@@ -29,8 +29,8 @@
 				max-width: 500px;
 				margin: 1.5rem auto;
 				padding: 0 1.5rem;
-				font-size: 0.75rem;
-				color: #555;
+				font-size: 1.0rem;
+				color: #e0e0e0;
 				line-height: 1.7;
 			}
 			.about p { margin-bottom: 0.5rem; }
@@ -62,13 +62,11 @@
     <moq-city></moq-city>
 	<div class="about" id="about">
 			<p>Click a city to observe! Multiple viewers can control the camera and regenerate the city </p>
-			<p>
-				A generic <a href="https://moq.dev">MoQ</a> relay is used for everything:
-			</p>
+
+			<h2> Features: </h2>
 			<ul>
-				<li>Discovering online cities and viewers.</li>
-				<li>Transmitting video tracks, metadata, and controls.</li>
-				<li>Pausing encoding when there are no subscribers.</li>
+				<li><strong>🦀 Rust: </strong> moq-mux + moq-video handles all the video encoding. moq-net handles networking.   </li> 
+				<li> <strong> 🌐Web: </strong> moq-watch handles rendering , moq-net handles networking </li>
 			</ul>
 		</div>
     <div id="root"></div>
